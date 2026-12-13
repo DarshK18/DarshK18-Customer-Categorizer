@@ -1,4 +1,5 @@
-
+[![Architecture diagram of darshk18/darshk18-customer-categorizer](https://gitdiagram.com/darshk18/darshk18-customer-categorizer/diagram.png)](https://gitdiagram.com/darshk18/darshk18-customer-categorizer?utm_source=readme&utm_medium=picture)
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/darshk18/darshk18-customer-categorizer?utm_source=readme&utm_medium=badge)
 # Customer Personality Segmentation
 
 ## Problem statement
